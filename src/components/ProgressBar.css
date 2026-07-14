@@ -1,0 +1,185 @@
+.progress-bar-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem 2rem;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.progress-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.progress-value {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+/* Road / Lane wrapper for the driving truck */
+.progress-track-wrapper {
+  position: relative;
+  padding-top: 36px; /* Space for the truck on top */
+  padding-bottom: 4px;
+}
+
+.progress-track {
+  height: 8px;
+  background-color: var(--background);
+  border-radius: 100px;
+  position: relative;
+  overflow: visible; /* Let the truck be visible outside the bar */
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 100px;
+  width: 0;
+  transition: width 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+/* Moving Truck Container */
+.moving-truck-container {
+  position: absolute;
+  right: -42px; /* Position the truck centered at the edge of the fill line */
+  top: -28px;
+  z-index: 10;
+  pointer-events: none;
+}
+
+/* CSS Vector Truck Shape */
+.css-truck {
+  position: relative;
+  width: 76px;
+  height: 28px;
+  display: flex;
+  align-items: flex-start;
+}
+
+/* Cargo Compartment */
+.truck-cargo {
+  width: 54px;
+  height: 20px;
+  background-color: #FFFFFF;
+  border: 1.5px solid #051329;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+  z-index: 2;
+}
+
+.truck-logo-text {
+  font-size: 7px;
+  font-weight: 900;
+  color: #051329;
+  letter-spacing: 0.2px;
+  user-select: none;
+}
+
+.logo-highlight-orange {
+  color: #FF8A00;
+}
+
+/* Cabin Compartment */
+.truck-cabin {
+  width: 16px;
+  height: 14px;
+  background-color: var(--primary); /* Brand Blue */
+  border: 1.5px solid #051329;
+  border-left: none;
+  border-top-right-radius: 6px;
+  border-bottom-right-radius: 2px;
+  margin-top: 6px; /* Align cabin to the bottom of the cargo */
+  position: relative;
+  z-index: 2;
+}
+
+.cabin-window {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 7px;
+  height: 5px;
+  background-color: #E0F2FE;
+  border-top-right-radius: 3px;
+  border: 1px solid #051329;
+}
+
+/* Wheels */
+.truck-wheel {
+  width: 10px;
+  height: 10px;
+  background-color: #051329;
+  border: 1.5px solid #FFFFFF;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 0px;
+  z-index: 3;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+
+.wheel-back {
+  left: 8px;
+}
+
+.wheel-front {
+  left: 42px;
+}
+
+/* Wheel Spin Animation */
+.spinning {
+  animation: spin-wheel 0.5s linear infinite;
+}
+
+@keyframes spin-wheel {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Glow effect */
+.progress-glow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.25) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: translateX(-100%);
+  animation: shimmer-bar 2.5s infinite;
+}
+
+@keyframes shimmer-bar {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@media (max-width: 576px) {
+  .progress-bar-card {
+    padding: 1.25rem 1.5rem;
+  }
+}

@@ -1,0 +1,1945 @@
+{
+  "shipments": [
+    {
+      "trackingNumber": "ON-54321-EXP",
+      "shipmentId": "SH-8849201-IND",
+      "orderNumber": "ORD-993821",
+      "referenceNumber": "REF-88301",
+      "status": "Delivered",
+      "courierPartner": "ON Express Priority",
+      "currentLocation": "Nagpur Airport Sort Hub",
+      "destination": "Mumbai, Maharashtra",
+      "estimatedDeliveryDate": "July 03, 2026",
+      "bookingDate": "June 28, 2026",
+      "dispatchDate": "June 29, 2026",
+      "deliveryType": "Express Air",
+      "weight": "2.4 kg",
+      "dimensions": "30 x 20 x 15 cm",
+      "packageType": "Cardboard Box",
+      "serviceType": "Door-to-Door Premium",
+      "senderName": "TechGear Solutions (Bangalore)",
+      "receiverName": "Ankit Sharma (Mumbai)",
+      "progressPercent": 72,
+      "eta": "1 Day 4 Hours",
+      "remainingDistance": "280 km",
+      "mapData": {
+        "truckLocation": {
+          "x": 60,
+          "y": 55
+        },
+        "originCoords": {
+          "x": 30,
+          "y": 75
+        },
+        "destCoords": {
+          "x": 75,
+          "y": 35
+        },
+        "currentHub": "Nagpur Hub",
+        "nextDestination": "Mumbai Main Sorting Facility",
+        "routePoints": [
+          {
+            "x": 30,
+            "y": 75
+          },
+          {
+            "x": 45,
+            "y": 65
+          },
+          {
+            "x": 60,
+            "y": 55
+          },
+          {
+            "x": 75,
+            "y": 35
+          }
+        ]
+      },
+      "summary": {
+        "status": "In Transit",
+        "currentHub": "Nagpur Hub",
+        "nextDestination": "Mumbai Hub",
+        "deliveryPartner": "ON Ground Fleet"
+      },
+      "details": {
+        "origin": "Bengaluru, Karnataka",
+        "destination": "Mumbai, Maharashtra",
+        "bookingDate": "June 28, 2026",
+        "dispatchDate": "June 29, 2026",
+        "packageType": "Electronics Box",
+        "weight": "2.4 kg",
+        "dimensions": "30 x 20 x 15 cm",
+        "serviceType": "Express Delivery",
+        "expectedDelivery": "July 03, 2026"
+      },
+      "timeline": [
+        {
+          "stage": "Order Placed",
+          "status": "completed",
+          "date": "June 28, 2026",
+          "time": "10:30 AM",
+          "location": "Bengaluru, Karnataka",
+          "description": "Shipment details received and package registered."
+        },
+        {
+          "stage": "Picked Up",
+          "status": "completed",
+          "date": "June 28, 2026",
+          "time": "04:15 PM",
+          "location": "Bangalore South Office",
+          "description": "Package picked up by courier partner."
+        },
+        {
+          "stage": "Reached Warehouse",
+          "status": "completed",
+          "date": "June 29, 2026",
+          "time": "02:00 AM",
+          "location": "Bangalore Central Sorting Hub",
+          "description": "Shipment sorted and processed for dispatch."
+        },
+        {
+          "stage": "In Transit",
+          "status": "current",
+          "date": "June 30, 2026",
+          "time": "09:45 AM",
+          "location": "Nagpur Airport Sort Hub",
+          "description": "In transit to destination hub. Currently at Nagpur Hub."
+        },
+        {
+          "stage": "Arrived at Destination Hub",
+          "status": "pending",
+          "date": "--",
+          "time": "--",
+          "location": "Mumbai Sorting Hub",
+          "description": "Awaiting arrival at destination facility."
+        },
+        {
+          "stage": "Out for Delivery",
+          "status": "pending",
+          "date": "--",
+          "time": "--",
+          "location": "Mumbai Express Center",
+          "description": "Package will be assigned to a delivery agent."
+        },
+        {
+          "stage": "Delivered",
+          "status": "pending",
+          "date": "--",
+          "time": "--",
+          "location": "Mumbai Delivery Address",
+          "description": "To be delivered to recipient."
+        }
+      ],
+      "history": [
+        {
+          "date": "June 30, 2026",
+          "time": "09:45 AM",
+          "location": "Nagpur Hub, Maharashtra",
+          "status": "In Transit",
+          "description": "Arrived and processed at transit sorting facility."
+        },
+        {
+          "date": "June 29, 2026",
+          "time": "11:30 PM",
+          "location": "Bangalore Central Sorting Hub",
+          "status": "In Transit",
+          "description": "Dispatched towards destination hub via air transport."
+        },
+        {
+          "date": "June 29, 2026",
+          "time": "02:00 AM",
+          "location": "Bangalore Central Sorting Hub",
+          "status": "Reached Warehouse",
+          "description": "Sorted and prepared for line-haul dispatch."
+        },
+        {
+          "date": "June 28, 2026",
+          "time": "04:15 PM",
+          "location": "Bangalore South Office",
+          "status": "Picked Up",
+          "description": "Package picked up and in-scanned."
+        },
+        {
+          "date": "June 28, 2026",
+          "time": "10:30 AM",
+          "location": "Bangalore, Karnataka",
+          "status": "Order Placed",
+          "description": "Shipment booked online. Awaiting pickup."
+        }
+      ],
+      "id": "DD9ePXBiPt8"
+    },
+    {
+      "trackingNumber": "ON-98765-EXP",
+      "shipmentId": "SH-1029384-IND",
+      "orderNumber": "ORD-554210",
+      "referenceNumber": "REF-22910",
+      "status": "Delivered",
+      "courierPartner": "ON Ground Logistics",
+      "currentLocation": "Delhi NCR Office",
+      "destination": "New Delhi",
+      "estimatedDeliveryDate": "June 29, 2026",
+      "bookingDate": "June 25, 2026",
+      "dispatchDate": "June 26, 2026",
+      "deliveryType": "Standard Ground",
+      "weight": "5.8 kg",
+      "dimensions": "45 x 30 x 20 cm",
+      "packageType": "Heavy Box",
+      "serviceType": "Standard Delivery",
+      "senderName": "Apex Retailers Ltd (Chennai)",
+      "receiverName": "Meenakshi Gupta (New Delhi)",
+      "progressPercent": 100,
+      "eta": "Delivered",
+      "remainingDistance": "0 km",
+      "mapData": {
+        "truckLocation": {
+          "x": 80,
+          "y": 20
+        },
+        "originCoords": {
+          "x": 40,
+          "y": 85
+        },
+        "destCoords": {
+          "x": 80,
+          "y": 20
+        },
+        "currentHub": "Delhi NCR Office",
+        "nextDestination": "Delivered",
+        "routePoints": [
+          {
+            "x": 40,
+            "y": 85
+          },
+          {
+            "x": 50,
+            "y": 65
+          },
+          {
+            "x": 65,
+            "y": 45
+          },
+          {
+            "x": 80,
+            "y": 20
+          }
+        ]
+      },
+      "summary": {
+        "status": "Delivered",
+        "currentHub": "Delhi NCR Office",
+        "nextDestination": "Recipient Home",
+        "deliveryPartner": "Rohan Kumar (Delivery Agent)"
+      },
+      "details": {
+        "origin": "Chennai, Tamil Nadu",
+        "destination": "New Delhi, Delhi",
+        "bookingDate": "June 25, 2026",
+        "dispatchDate": "June 26, 2026",
+        "packageType": "Cardboard Box",
+        "weight": "5.8 kg",
+        "dimensions": "45 x 30 x 20 cm",
+        "serviceType": "Standard Delivery",
+        "expectedDelivery": "June 29, 2026"
+      },
+      "timeline": [
+        {
+          "stage": "Order Placed",
+          "status": "completed",
+          "date": "June 25, 2026",
+          "time": "09:00 AM",
+          "location": "Chennai, Tamil Nadu",
+          "description": "Order booked and shipment labeled."
+        },
+        {
+          "stage": "Picked Up",
+          "status": "completed",
+          "date": "June 25, 2026",
+          "time": "03:30 PM",
+          "location": "Chennai Hub",
+          "description": "Picked up and scanned at local office."
+        },
+        {
+          "stage": "Reached Warehouse",
+          "status": "completed",
+          "date": "June 26, 2026",
+          "time": "08:15 AM",
+          "location": "Chennai Central Sorting Center",
+          "description": "Sorted and dispatched via ground transport."
+        },
+        {
+          "stage": "In Transit",
+          "status": "completed",
+          "date": "June 27, 2026",
+          "time": "11:20 PM",
+          "location": "Bhopal Transit Hub",
+          "description": "In transit. Passed through central India sorting hub."
+        },
+        {
+          "stage": "Arrived at Destination Hub",
+          "status": "completed",
+          "date": "June 28, 2026",
+          "time": "05:40 PM",
+          "location": "Delhi Main Sorting Facility",
+          "description": "Arrived at destination sorting center. Prepared for local dispatch."
+        },
+        {
+          "stage": "Out for Delivery",
+          "status": "completed",
+          "date": "June 29, 2026",
+          "time": "09:15 AM",
+          "location": "Delhi NCR Office",
+          "description": "Out for delivery with agent Rohan Kumar."
+        },
+        {
+          "stage": "Delivered",
+          "status": "current",
+          "date": "June 29, 2026",
+          "time": "02:45 PM",
+          "location": "New Delhi Residence",
+          "description": "Delivered successfully. Signed by: Meenakshi Gupta."
+        }
+      ],
+      "history": [
+        {
+          "date": "June 29, 2026",
+          "time": "02:45 PM",
+          "location": "New Delhi Residence",
+          "status": "Delivered",
+          "description": "Package delivered to recipient. Signed by Meenakshi."
+        },
+        {
+          "date": "June 29, 2026",
+          "time": "09:15 AM",
+          "location": "Delhi NCR Office",
+          "status": "Out for Delivery",
+          "description": "Dispatched for door delivery."
+        },
+        {
+          "date": "June 28, 2026",
+          "time": "05:40 PM",
+          "location": "Delhi Main Sorting Facility",
+          "status": "Reached Warehouse",
+          "description": "Received and sorted for regional delivery."
+        },
+        {
+          "date": "June 27, 2026",
+          "time": "11:20 PM",
+          "location": "Bhopal Transit Hub",
+          "status": "In Transit",
+          "description": "In transit. Dispatched from Bhopal."
+        },
+        {
+          "date": "June 26, 2026",
+          "time": "08:15 AM",
+          "location": "Chennai Central Sorting Center",
+          "status": "In Transit",
+          "description": "Processed and dispatched via line-haul truck."
+        },
+        {
+          "date": "June 25, 2026",
+          "time": "03:30 PM",
+          "location": "Chennai Hub",
+          "status": "Picked Up",
+          "description": "Received at origin pickup hub."
+        },
+        {
+          "date": "June 25, 2026",
+          "time": "09:00 AM",
+          "location": "Chennai, Tamil Nadu",
+          "status": "Order Placed",
+          "description": "Shipment registered by merchant."
+        }
+      ],
+      "id": "t3jNexggU8M"
+    },
+    {
+      "trackingNumber": "ON-11223-EXP",
+      "shipmentId": "SH-3049182-IND",
+      "orderNumber": "ORD-441029",
+      "referenceNumber": "REF-11928",
+      "status": "Pending",
+      "courierPartner": "ON Express Priority",
+      "currentLocation": "Kolkata, West Bengal",
+      "destination": "Patna, Bihar",
+      "estimatedDeliveryDate": "July 05, 2026",
+      "bookingDate": "June 30, 2026",
+      "dispatchDate": "--",
+      "deliveryType": "Express Air",
+      "weight": "0.5 kg",
+      "dimensions": "15 x 10 x 5 cm",
+      "packageType": "Document Envelope",
+      "serviceType": "Next-Day Air",
+      "senderName": "National Bank of India",
+      "receiverName": "Vikram Kumar (Patna)",
+      "progressPercent": 15,
+      "eta": "Awaiting Pickup",
+      "remainingDistance": "580 km",
+      "mapData": {
+        "truckLocation": {
+          "x": 20,
+          "y": 70
+        },
+        "originCoords": {
+          "x": 20,
+          "y": 70
+        },
+        "destCoords": {
+          "x": 45,
+          "y": 40
+        },
+        "currentHub": "Kolkata Main Booking Hub",
+        "nextDestination": "Kolkata Airport Sorting Facility",
+        "routePoints": [
+          {
+            "x": 20,
+            "y": 70
+          },
+          {
+            "x": 45,
+            "y": 40
+          }
+        ]
+      },
+      "summary": {
+        "status": "Pending",
+        "currentHub": "Kolkata Booking Hub",
+        "nextDestination": "Kolkata Airport",
+        "deliveryPartner": "ON Courier Partner"
+      },
+      "details": {
+        "origin": "Kolkata, West Bengal",
+        "destination": "Patna, Bihar",
+        "bookingDate": "June 30, 2026",
+        "dispatchDate": "Awaiting Pickup",
+        "packageType": "Document Envelope",
+        "weight": "0.5 kg",
+        "dimensions": "15 x 10 x 5 cm",
+        "serviceType": "Next-Day Air",
+        "expectedDelivery": "July 05, 2026"
+      },
+      "timeline": [
+        {
+          "stage": "Order Placed",
+          "status": "current",
+          "date": "June 30, 2026",
+          "time": "02:30 PM",
+          "location": "Kolkata, West Bengal",
+          "description": "Shipment booked. Awaiting pickup from shipper."
+        },
+        {
+          "stage": "Picked Up",
+          "status": "pending",
+          "date": "--",
+          "time": "--",
+          "location": "Kolkata Hub",
+          "description": "Awaiting pickup."
+        },
+        {
+          "stage": "Reached Warehouse",
+          "status": "pending",
+          "date": "--",
+          "time": "--",
+          "location": "Kolkata Airport Sorting Facility",
+          "description": "Awaiting arrival at sorting facility."
+        },
+        {
+          "stage": "In Transit",
+          "status": "pending",
+          "date": "--",
+          "time": "--",
+          "location": "--",
+          "description": "Package in transit."
+        },
+        {
+          "stage": "Arrived at Destination Hub",
+          "status": "pending",
+          "date": "--",
+          "time": "--",
+          "location": "Patna Sorting Hub",
+          "description": "Awaiting arrival at Patna hub."
+        },
+        {
+          "stage": "Out for Delivery",
+          "status": "pending",
+          "date": "--",
+          "time": "--",
+          "location": "Patna Office",
+          "description": "Awaiting out-for-delivery scan."
+        },
+        {
+          "stage": "Delivered",
+          "status": "pending",
+          "date": "--",
+          "time": "--",
+          "location": "Patna Address",
+          "description": "Package delivery."
+        }
+      ],
+      "history": [
+        {
+          "date": "June 30, 2026",
+          "time": "02:30 PM",
+          "location": "Kolkata, West Bengal",
+          "status": "Order Placed",
+          "description": "Shipment booked and manifest generated."
+        }
+      ],
+      "id": "_2vhyI1yOkQ"
+    },
+    {
+      "trackingNumber": "ON-44556-EXP",
+      "shipmentId": "SH-5538201-IND",
+      "orderNumber": "ORD-110294",
+      "referenceNumber": "REF-77382",
+      "status": "Delivered",
+      "courierPartner": "ON Ground Logistics",
+      "currentLocation": "Guwahati Hub, Assam",
+      "destination": "Shillong, Meghalaya",
+      "estimatedDeliveryDate": "July 04, 2026 (Delayed)",
+      "bookingDate": "June 26, 2026",
+      "dispatchDate": "June 27, 2026",
+      "deliveryType": "Standard Ground",
+      "weight": "1.2 kg",
+      "dimensions": "25 x 15 x 10 cm",
+      "packageType": "Small Box",
+      "serviceType": "Standard Ground",
+      "senderName": "Bhasin Publications",
+      "receiverName": "Esha Marak (Shillong)",
+      "progressPercent": 55,
+      "eta": "Delayed - 2 Days",
+      "remainingDistance": "120 km",
+      "mapData": {
+        "truckLocation": {
+          "x": 50,
+          "y": 40
+        },
+        "originCoords": {
+          "x": 20,
+          "y": 50
+        },
+        "destCoords": {
+          "x": 80,
+          "y": 30
+        },
+        "currentHub": "Guwahati Hub",
+        "nextDestination": "Shillong Local Hub",
+        "routePoints": [
+          {
+            "x": 20,
+            "y": 50
+          },
+          {
+            "x": 50,
+            "y": 40
+          },
+          {
+            "x": 80,
+            "y": 30
+          }
+        ]
+      },
+      "summary": {
+        "status": "Delayed",
+        "currentHub": "Guwahati Hub (Weather Delay)",
+        "nextDestination": "Shillong Hub",
+        "deliveryPartner": "ON Northeast Ground"
+      },
+      "details": {
+        "origin": "Guwahati, Assam",
+        "destination": "Shillong, Meghalaya",
+        "bookingDate": "June 26, 2026",
+        "dispatchDate": "June 27, 2026",
+        "packageType": "Cardboard Box",
+        "weight": "1.2 kg",
+        "dimensions": "25 x 15 x 10 cm",
+        "serviceType": "Standard Ground",
+        "expectedDelivery": "July 04, 2026 (Original: July 02)"
+      },
+      "timeline": [
+        {
+          "stage": "Order Placed",
+          "status": "completed",
+          "date": "June 26, 2026",
+          "time": "11:00 AM",
+          "location": "Guwahati, Assam",
+          "description": "Shipment booked online."
+        },
+        {
+          "stage": "Picked Up",
+          "status": "completed",
+          "date": "June 26, 2026",
+          "time": "05:00 PM",
+          "location": "Guwahati Hub",
+          "description": "Picked up and scanned."
+        },
+        {
+          "stage": "Reached Warehouse",
+          "status": "completed",
+          "date": "June 27, 2026",
+          "time": "09:00 AM",
+          "location": "Guwahati Central Hub",
+          "description": "Arrived at Guwahati main sorting facility."
+        },
+        {
+          "stage": "In Transit",
+          "status": "current",
+          "date": "June 28, 2026",
+          "time": "08:30 AM",
+          "location": "Guwahati Hub",
+          "description": "Delayed due to landslide / heavy rainfall. Package is safe at the facility."
+        },
+        {
+          "stage": "Arrived at Destination Hub",
+          "status": "pending",
+          "date": "--",
+          "time": "--",
+          "location": "Shillong Sorting Facility",
+          "description": "Awaiting dispatch from Guwahati."
+        },
+        {
+          "stage": "Out for Delivery",
+          "status": "pending",
+          "date": "--",
+          "time": "--",
+          "location": "Shillong Office",
+          "description": "Package delivery pending."
+        },
+        {
+          "stage": "Delivered",
+          "status": "pending",
+          "date": "--",
+          "time": "--",
+          "location": "Shillong Residence",
+          "description": "Delivery pending."
+        }
+      ],
+      "history": [
+        {
+          "date": "June 28, 2026",
+          "time": "08:30 AM",
+          "location": "Guwahati Hub, Assam",
+          "status": "Delayed",
+          "description": "Shipment delayed due to severe weather and roadblocks. Under secure storage."
+        },
+        {
+          "date": "June 27, 2026",
+          "time": "09:00 AM",
+          "location": "Guwahati Central Hub",
+          "status": "Reached Warehouse",
+          "description": "Sorted and prepared for regional dispatch."
+        },
+        {
+          "date": "June 26, 2026",
+          "time": "05:00 PM",
+          "location": "Guwahati Hub",
+          "status": "Picked Up",
+          "description": "Received at local sorting branch."
+        },
+        {
+          "date": "June 26, 2026",
+          "time": "11:00 AM",
+          "location": "Guwahati, Assam",
+          "status": "Order Placed",
+          "description": "Shipment registered by merchant."
+        }
+      ],
+      "id": "EbCHIILCTRo"
+    },
+    {
+      "trackingNumber": "ON-94376-EXP",
+      "senderName": "TechGear Solutions (Bangalore)",
+      "receiverName": "Ankit Sharma (Mumbai)",
+      "destination": "Mumbai, Maharashtra",
+      "status": "In Transit",
+      "weight": "",
+      "serviceType": "Standard Ground",
+      "shipmentId": "SH-194376-IND",
+      "orderNumber": "ORD-294376",
+      "referenceNumber": "REF-94376",
+      "courierPartner": "ON Express Priority",
+      "currentLocation": "Origin Hub",
+      "estimatedDeliveryDate": "TBD",
+      "bookingDate": "July 01, 2026",
+      "dispatchDate": "Awaiting Pickup",
+      "deliveryType": "Standard Ground",
+      "dimensions": "Standard",
+      "packageType": "Box",
+      "progressPercent": 50,
+      "eta": "Pending",
+      "remainingDistance": "Calculating...",
+      "summary": {
+        "status": "In Transit",
+        "currentHub": "Origin Hub",
+        "nextDestination": "Mumbai, Maharashtra",
+        "deliveryPartner": "ON Ground Fleet"
+      },
+      "timeline": [],
+      "history": [],
+      "id": "HGaQ7d3MRws"
+    },
+    {
+      "trackingNumber": "ON-66835-EXP",
+      "senderName": "ankit",
+      "receiverName": "anit shukla",
+      "destination": "patna",
+      "status": "In Transit",
+      "weight": "",
+      "serviceType": "Standard Ground",
+      "shipmentId": "SH-166835-IND",
+      "orderNumber": "ORD-266835",
+      "referenceNumber": "REF-66835",
+      "courierPartner": "ON Express Priority",
+      "currentLocation": "Origin Hub",
+      "estimatedDeliveryDate": "TBD",
+      "bookingDate": "July 01, 2026",
+      "dispatchDate": "Awaiting Pickup",
+      "deliveryType": "Standard Ground",
+      "dimensions": "Standard",
+      "packageType": "Box",
+      "progressPercent": 50,
+      "eta": "Pending",
+      "remainingDistance": "Calculating...",
+      "summary": {
+        "status": "In Transit",
+        "currentHub": "Origin Hub",
+        "nextDestination": "patna",
+        "deliveryPartner": "ON Ground Fleet"
+      },
+      "timeline": [],
+      "history": [],
+      "id": "v3bUlodGrIM"
+    },
+    {
+      "trackingNumber": "ON-19720-EXP",
+      "shipmentId": "SH-119720-IND",
+      "orderNumber": "ORD-219720",
+      "referenceNumber": "REF-19720",
+      "status": "Pending",
+      "courierPartner": "ON Express Priority",
+      "currentLocation": "Mumbai, Maharashtra",
+      "destination": "Delhi, NCR",
+      "estimatedDeliveryDate": "July 05, 2026",
+      "bookingDate": "June 30, 2026",
+      "dispatchDate": "Awaiting Pickup",
+      "deliveryType": "Express Air",
+      "weight": "2 kg",
+      "dimensions": "20 x 15 x 10 cm",
+      "packageType": "Cardboard Box",
+      "serviceType": "Next-Day Air",
+      "senderName": "Demo User (Booked)",
+      "receiverName": "Recipient (Delhi)",
+      "progressPercent": 10,
+      "eta": "2 Days",
+      "remainingDistance": "Calculating...",
+      "mapData": {
+        "truckLocation": {
+          "x": 30,
+          "y": 70
+        },
+        "originCoords": {
+          "x": 30,
+          "y": 70
+        },
+        "destCoords": {
+          "x": 70,
+          "y": 40
+        },
+        "currentHub": "Mumbai Hub",
+        "nextDestination": "Sorting Facility",
+        "routePoints": [
+          {
+            "x": 30,
+            "y": 70
+          },
+          {
+            "x": 70,
+            "y": 40
+          }
+        ]
+      },
+      "summary": {
+        "status": "Pending",
+        "currentHub": "Mumbai Hub",
+        "nextDestination": "Delhi, NCR",
+        "deliveryPartner": "ON Ground Fleet"
+      },
+      "details": {
+        "origin": "Mumbai, Maharashtra",
+        "destination": "Delhi, NCR",
+        "bookingDate": "June 30, 2026",
+        "dispatchDate": "Awaiting Pickup",
+        "packageType": "Cardboard Box",
+        "weight": "2 kg",
+        "dimensions": "20 x 15 x 10 cm",
+        "serviceType": "Express Air",
+        "expectedDelivery": "July 05, 2026"
+      },
+      "timeline": [
+        {
+          "stage": "Order Placed",
+          "status": "current",
+          "date": "June 30, 2026",
+          "time": "05:00 PM",
+          "location": "Mumbai, Maharashtra",
+          "description": "Shipment booked online via Rate Calculator. Awaiting courier pickup."
+        },
+        {
+          "stage": "Picked Up",
+          "status": "pending",
+          "date": "--",
+          "time": "--",
+          "location": "--",
+          "description": "Awaiting pickup."
+        },
+        {
+          "stage": "Reached Warehouse",
+          "status": "pending",
+          "date": "--",
+          "time": "--",
+          "location": "--",
+          "description": "Awaiting sorting."
+        },
+        {
+          "stage": "In Transit",
+          "status": "pending",
+          "date": "--",
+          "time": "--",
+          "location": "--",
+          "description": "Package in transit."
+        },
+        {
+          "stage": "Arrived at Destination Hub",
+          "status": "pending",
+          "date": "--",
+          "time": "--",
+          "location": "--",
+          "description": "Awaiting arrival."
+        },
+        {
+          "stage": "Out for Delivery",
+          "status": "pending",
+          "date": "--",
+          "time": "--",
+          "location": "--",
+          "description": "Package delivery pending."
+        },
+        {
+          "stage": "Delivered",
+          "status": "pending",
+          "date": "--",
+          "time": "--",
+          "location": "--",
+          "description": "Delivery pending."
+        }
+      ],
+      "history": [
+        {
+          "date": "June 30, 2026",
+          "time": "05:00 PM",
+          "location": "Mumbai, Maharashtra",
+          "status": "Order Placed",
+          "description": "Shipment booked online. Manifest generated."
+        }
+      ],
+      "id": "O3NjA9bu0I0"
+    },
+    {
+      "trackingNumber": "ON-58623-EXP",
+      "senderName": "priya",
+      "receiverName": "ankit",
+      "destination": "kharrr ",
+      "status": "In Transit",
+      "weight": "",
+      "serviceType": "Standard Ground",
+      "shipmentId": "SH-158623-IND",
+      "orderNumber": "ORD-258623",
+      "referenceNumber": "REF-58623",
+      "courierPartner": "ON Express Priority",
+      "currentLocation": "Origin Hub",
+      "estimatedDeliveryDate": "TBD",
+      "bookingDate": "July 09, 2026",
+      "dispatchDate": "Awaiting Pickup",
+      "deliveryType": "Standard Ground",
+      "dimensions": "Standard",
+      "packageType": "Box",
+      "progressPercent": 50,
+      "eta": "Pending",
+      "remainingDistance": "Calculating...",
+      "summary": {
+        "status": "In Transit",
+        "currentHub": "Origin Hub",
+        "nextDestination": "kharrr ",
+        "deliveryPartner": "ON Ground Fleet"
+      },
+      "timeline": [],
+      "history": [],
+      "id": "p9qGf-Mruxs"
+    },
+    {
+      "trackingNumber": "LTX993821034IN",
+      "shipmentId": "SH-121794-IND",
+      "orderNumber": "ORD00126",
+      "referenceNumber": "REF-21794",
+      "status": "Delayed",
+      "courierPartner": "ON Express Bulk Service",
+      "currentLocation": "Chennai, TN",
+      "destination": "Kolkata, WB",
+      "estimatedDeliveryDate": "TBD",
+      "bookingDate": "July 09, 2026",
+      "dispatchDate": "Manifest Created",
+      "deliveryType": "Express Air",
+      "weight": "3.5 kg",
+      "dimensions": "Standard",
+      "packageType": "Box",
+      "progressPercent": 50,
+      "eta": "Pending",
+      "remainingDistance": "Calculating...",
+      "summary": {
+        "status": "In Transit",
+        "currentHub": "Chennai, TN",
+        "nextDestination": "Kolkata, WB",
+        "deliveryPartner": "ON Ground Fleet"
+      },
+      "timeline": [],
+      "history": [],
+      "id": "fvf8fsr8ems",
+      "senderName": "ankit",
+      "receiverName": "anit shukla"
+    },
+    {
+      "trackingNumber": "LTX882910394IN",
+      "shipmentId": "SH-160349-IND",
+      "orderNumber": "ORD00127",
+      "referenceNumber": "REF-60349",
+      "status": "Delivered",
+      "courierPartner": "ON Express Bulk Service",
+      "currentLocation": "Pune, MH",
+      "destination": "Hyderabad, TS",
+      "estimatedDeliveryDate": "TBD",
+      "bookingDate": "July 09, 2026",
+      "dispatchDate": "Manifest Created",
+      "deliveryType": "Standard Ground",
+      "weight": "1.8 kg",
+      "dimensions": "Standard",
+      "packageType": "Box",
+      "progressPercent": 100,
+      "eta": "Pending",
+      "remainingDistance": "Calculating...",
+      "summary": {
+        "status": "Delivered",
+        "currentHub": "Pune, MH",
+        "nextDestination": "Hyderabad, TS",
+        "deliveryPartner": "ON Ground Fleet"
+      },
+      "timeline": [],
+      "history": [],
+      "id": "1c-9msSnguo"
+    },
+    {
+      "trackingNumber": "LTX772810293IN",
+      "shipmentId": "SH-152387-IND",
+      "orderNumber": "ORD00128",
+      "referenceNumber": "REF-52387",
+      "status": "Delayed",
+      "courierPartner": "ON Express Bulk Service",
+      "currentLocation": "Ahmedabad, GJ",
+      "destination": "Delhi, NCR",
+      "estimatedDeliveryDate": "TBD",
+      "bookingDate": "July 09, 2026",
+      "dispatchDate": "Manifest Created",
+      "deliveryType": "Standard Ground",
+      "weight": "12.4 kg",
+      "dimensions": "Standard",
+      "packageType": "Box",
+      "progressPercent": 10,
+      "eta": "Pending",
+      "remainingDistance": "Calculating...",
+      "summary": {
+        "status": "Delayed",
+        "currentHub": "Ahmedabad, GJ",
+        "nextDestination": "Delhi, NCR",
+        "deliveryPartner": "ON Ground Fleet"
+      },
+      "timeline": [],
+      "history": [],
+      "id": "RSlqtiriLaQ"
+    },
+    {
+      "trackingNumber": "LTX19870IN",
+      "senderName": "Codingninja",
+      "receiverName": "ankit",
+      "destination": "delhi",
+      "status": "In Transit",
+      "weight": "5kg",
+      "serviceType": "Standard Ground",
+      "shipmentId": "SH-119870-IND",
+      "orderNumber": "ORD19870",
+      "referenceNumber": "REF-19870",
+      "courierPartner": "ON Express Priority",
+      "currentLocation": "Origin Sort Facility",
+      "estimatedDeliveryDate": "TBD",
+      "bookingDate": "July 09, 2026",
+      "dispatchDate": "Awaiting Pickup",
+      "deliveryType": "Standard Ground",
+      "dimensions": "Standard Box",
+      "packageType": "Box",
+      "progressPercent": 50,
+      "eta": "2-5 Days",
+      "remainingDistance": "Calculating...",
+      "summary": {
+        "status": "In Transit",
+        "currentHub": "Origin Hub",
+        "nextDestination": "delhi",
+        "deliveryPartner": "ON Ground Fleet"
+      },
+      "timeline": [],
+      "history": [],
+      "id": "lf5XOCrZ1J8"
+    },
+    {
+      "trackingNumber": "ON-51912-EXP",
+      "shipmentId": "SH-151912-IND",
+      "orderNumber": "ORD-251912",
+      "referenceNumber": "REF-51912",
+      "status": "Pending",
+      "courierPartner": "ON Express Priority",
+      "currentLocation": "Mumbai, Maharashtra",
+      "destination": "Delhi, NCR",
+      "estimatedDeliveryDate": "July 05, 2026",
+      "bookingDate": "June 30, 2026",
+      "dispatchDate": "Awaiting Pickup",
+      "deliveryType": "Express Air",
+      "weight": "2 kg",
+      "dimensions": "20 x 15 x 10 cm",
+      "packageType": "Cardboard Box",
+      "serviceType": "Next-Day Air",
+      "senderName": "Demo User (Booked)",
+      "receiverName": "Recipient (Delhi)",
+      "progressPercent": 10,
+      "eta": "2 Days",
+      "remainingDistance": "Calculating...",
+      "mapData": {
+        "truckLocation": {
+          "x": 30,
+          "y": 70
+        },
+        "originCoords": {
+          "x": 30,
+          "y": 70
+        },
+        "destCoords": {
+          "x": 70,
+          "y": 40
+        },
+        "currentHub": "Mumbai Hub",
+        "nextDestination": "Sorting Facility",
+        "routePoints": [
+          {
+            "x": 30,
+            "y": 70
+          },
+          {
+            "x": 70,
+            "y": 40
+          }
+        ]
+      },
+      "summary": {
+        "status": "Pending",
+        "currentHub": "Mumbai Hub",
+        "nextDestination": "Delhi, NCR",
+        "deliveryPartner": "ON Ground Fleet"
+      },
+      "details": {
+        "origin": "Mumbai, Maharashtra",
+        "destination": "Delhi, NCR",
+        "bookingDate": "June 30, 2026",
+        "dispatchDate": "Awaiting Pickup",
+        "packageType": "Cardboard Box",
+        "weight": "2 kg",
+        "dimensions": "20 x 15 x 10 cm",
+        "serviceType": "Express Air",
+        "expectedDelivery": "July 05, 2026"
+      },
+      "timeline": [
+        {
+          "stage": "Order Placed",
+          "status": "current",
+          "date": "June 30, 2026",
+          "time": "05:00 PM",
+          "location": "Mumbai, Maharashtra",
+          "description": "Shipment booked online via Rate Calculator. Awaiting courier pickup."
+        },
+        {
+          "stage": "Picked Up",
+          "status": "pending",
+          "date": "--",
+          "time": "--",
+          "location": "--",
+          "description": "Awaiting pickup."
+        },
+        {
+          "stage": "Reached Warehouse",
+          "status": "pending",
+          "date": "--",
+          "time": "--",
+          "location": "--",
+          "description": "Awaiting sorting."
+        },
+        {
+          "stage": "In Transit",
+          "status": "pending",
+          "date": "--",
+          "time": "--",
+          "location": "--",
+          "description": "Package in transit."
+        },
+        {
+          "stage": "Arrived at Destination Hub",
+          "status": "pending",
+          "date": "--",
+          "time": "--",
+          "location": "--",
+          "description": "Awaiting arrival."
+        },
+        {
+          "stage": "Out for Delivery",
+          "status": "pending",
+          "date": "--",
+          "time": "--",
+          "location": "--",
+          "description": "Package delivery pending."
+        },
+        {
+          "stage": "Delivered",
+          "status": "pending",
+          "date": "--",
+          "time": "--",
+          "location": "--",
+          "description": "Delivery pending."
+        }
+      ],
+      "history": [
+        {
+          "date": "June 30, 2026",
+          "time": "05:00 PM",
+          "location": "Mumbai, Maharashtra",
+          "status": "Order Placed",
+          "description": "Shipment booked online. Manifest generated."
+        }
+      ],
+      "id": "2rs7he3zk"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "1",
+      "type": "success",
+      "message": "Shipment LTX123456789IN delivered successfully.",
+      "time": "2h ago"
+    },
+    {
+      "id": "2",
+      "type": "info",
+      "message": "Shipment LTX123456789IN is out for delivery.",
+      "time": "4h ago"
+    },
+    {
+      "id": "3",
+      "type": "warning",
+      "message": "Shipment LTX123456789IN delayed due to traffic.",
+      "time": "6h ago"
+    },
+    {
+      "id": "4",
+      "type": "invoice",
+      "message": "Invoice INV-2025-125 generated successfully.",
+      "time": "1d ago"
+    },
+    {
+      "type": "info",
+      "message": "Bulk uploaded 3 shipments successfully.",
+      "time": "Just now",
+      "id": "ziW_JKlkv3c"
+    },
+    {
+      "type": "success",
+      "message": "Shipment LTX19870IN successfully created.",
+      "time": "Just now",
+      "id": "P0FwjJFz72E"
+    },
+    {
+      "type": "success",
+      "message": "Registered commercial operator license for ankit.",
+      "time": "Just now",
+      "id": "ygp4qirv9"
+    },
+    {
+      "type": "info",
+      "message": "Registered vehicle br01db9868 (Tata 407) to logistics fleet.",
+      "time": "Just now",
+      "id": "53z4pxzvm"
+    },
+    {
+      "type": "info",
+      "message": "Dispatched Trip Plan: vehicle BR01DB9895 en route Patna → Delhi.",
+      "time": "Just now",
+      "id": "mz55hz06y"
+    },
+    {
+      "type": "info",
+      "message": "Registered vehicle BR02AX1759 (Ashok Leyland) to logistics fleet.",
+      "time": "Just now",
+      "id": "cbeigcjny"
+    },
+    {
+      "type": "success",
+      "message": "Registered commercial operator license for SONU.",
+      "time": "Just now",
+      "id": "ee6kzdygt"
+    },
+    {
+      "type": "info",
+      "message": "Dispatched Trip Plan: vehicle BR02AX1759 en route KOL → Delhi.",
+      "time": "Just now",
+      "id": "i6laiibrk"
+    }
+  ],
+  "customers": [
+    {
+      "id": "1",
+      "name": "TechMart India",
+      "email": "contact@techmart.in",
+      "shipments": 24
+    },
+    {
+      "id": "2",
+      "name": "Fashion Hub",
+      "email": "info@fashionhub.com",
+      "shipments": 18
+    },
+    {
+      "id": "3",
+      "name": "GadgetWorld",
+      "email": "support@gadgetworld.co",
+      "shipments": 32
+    }
+  ],
+  "fleet": [
+    {
+      "id": "1",
+      "vehicleNo": "BR01DB9895",
+      "type": "Tata 407",
+      "status": "Moving",
+      "driver": "Rajesh Kumar",
+      "fuelLevel": 78,
+      "totalDistanceKm": 4562
+    },
+    {
+      "id": "2",
+      "vehicleNo": "HR55AC1234",
+      "type": "Ashok Leyland",
+      "status": "Moving",
+      "driver": "Suresh Dev",
+      "fuelLevel": 62,
+      "totalDistanceKm": 4125
+    },
+    {
+      "id": "3",
+      "vehicleNo": "UP14HT6789",
+      "type": "Tata 1109",
+      "status": "Idle",
+      "driver": "Amit Patel",
+      "fuelLevel": 45,
+      "totalDistanceKm": 3876
+    },
+    {
+      "id": "4",
+      "vehicleNo": "RJ19GA4321",
+      "type": "Eicher Pro 2049",
+      "status": "Stopped",
+      "driver": "Vikram Singh",
+      "fuelLevel": 20,
+      "totalDistanceKm": 3256
+    },
+    {
+      "id": "5",
+      "vehicleNo": "MH12AB5678",
+      "type": "BharatBenz 1617",
+      "status": "Offline",
+      "driver": "Dinesh Sharma",
+      "fuelLevel": 90,
+      "totalDistanceKm": 2985
+    },
+    {
+      "vehicleNo": "br01db9868",
+      "type": "Tata 407",
+      "status": "Moving",
+      "driver": "ankit",
+      "fuelLevel": 75,
+      "totalDistanceKm": 3000,
+      "id": "6"
+    },
+    {
+      "vehicleNo": "BR02AX1759",
+      "type": "Ashok Leyland",
+      "status": "Moving",
+      "driver": "Dinesh Sharma",
+      "fuelLevel": 79,
+      "totalDistanceKm": 3800,
+      "id": "7"
+    }
+  ],
+  "drivers": [
+    {
+      "id": "1",
+      "name": "Rajesh Kumar",
+      "license": "DL-12345",
+      "status": "Active",
+      "phone": "+91 99887 76655"
+    },
+    {
+      "id": "2",
+      "name": "Suresh Dev",
+      "license": "DL-67890",
+      "status": "Active",
+      "phone": "+91 88776 65544"
+    },
+    {
+      "id": "3",
+      "name": "Amit Patel",
+      "license": "DL-11223",
+      "status": "Active",
+      "phone": "+91 77665 54433"
+    },
+    {
+      "id": "4",
+      "name": "Vikram Singh",
+      "license": "DL-44556",
+      "status": "Active",
+      "phone": "+91 66554 43322"
+    },
+    {
+      "id": "5",
+      "name": "Dinesh Sharma",
+      "license": "DL-77889",
+      "status": "Active",
+      "phone": "+91 55443 32211"
+    },
+    {
+      "name": "ankit",
+      "license": "789456412",
+      "phone": "7250977701",
+      "id": "6",
+      "status": "Active"
+    },
+    {
+      "name": "SONU",
+      "license": "9985475",
+      "phone": "72501977701",
+      "id": "7",
+      "status": "Active"
+    }
+  ],
+  "trips": [
+    {
+      "id": "1",
+      "vehicle": "BR01DB9895",
+      "route": "Jaipur → Delhi",
+      "status": "En Route",
+      "startTime": "May 21, 08:00 AM"
+    },
+    {
+      "id": "2",
+      "vehicle": "HR55AC1234",
+      "route": "Delhi → Agra",
+      "status": "En Route",
+      "startTime": "May 21, 09:30 AM"
+    },
+    {
+      "id": "3",
+      "vehicle": "UP14HT6789",
+      "route": "Rohtak → Delhi",
+      "status": "Completed",
+      "startTime": "May 20, 10:00 AM"
+    },
+    {
+      "vehicle": "BR01DB9895",
+      "route": "Patna → Delhi",
+      "status": "En Route",
+      "startTime": "May 21, 10:00 AM",
+      "id": "4"
+    },
+    {
+      "vehicle": "BR02AX1759",
+      "route": "KOL → Delhi",
+      "status": "En Route",
+      "startTime": "May 21, 10:00 AM",
+      "id": "5"
+    }
+  ],
+  "fleet_alerts": [
+    {
+      "id": "1",
+      "vehicle": "BR01DB9895",
+      "type": "critical",
+      "message": "Vehicle BR01DB9895 - Engine overheating detected",
+      "time": "10 min ago"
+    },
+    {
+      "id": "2",
+      "vehicle": "UP14HT6789",
+      "type": "warning",
+      "message": "Vehicle UP14HT6789 - Low fuel alert",
+      "time": "25 min ago"
+    },
+    {
+      "id": "3",
+      "vehicle": "RJ19GA4321",
+      "type": "critical",
+      "message": "Vehicle RJ19GA4321 - Harsh braking detected",
+      "time": "1 hr ago"
+    },
+    {
+      "id": "4",
+      "vehicle": "General",
+      "type": "info",
+      "message": "Maintenance Due - 5 vehicles maintenance due",
+      "time": "2 hrs ago"
+    },
+    {
+      "id": "5",
+      "vehicle": "General",
+      "type": "warning",
+      "message": "Driver Break Reminder - 3 drivers need break",
+      "time": "3 hrs ago"
+    },
+    {
+      "vehicle": "br01db9868",
+      "type": "info",
+      "message": "Vehicle br01db9868 successfully registered.",
+      "time": "Just now",
+      "id": "p786sozfk"
+    },
+    {
+      "vehicle": "BR02AX1759",
+      "type": "info",
+      "message": "Vehicle BR02AX1759 successfully registered.",
+      "time": "Just now",
+      "id": "icjgop1lb"
+    }
+  ],
+  "maintenance_schedule": [
+    {
+      "id": "1",
+      "vehicle": "BR01DB9895",
+      "type": "Tata 407",
+      "dueInDays": 3,
+      "dueDate": "25 May 2025"
+    },
+    {
+      "id": "2",
+      "vehicle": "HR55AC1234",
+      "type": "Ashok Leyland",
+      "dueInDays": 7,
+      "dueDate": "29 May 2025"
+    },
+    {
+      "id": "3",
+      "vehicle": "UP14HT6789",
+      "type": "Tata 1109",
+      "dueInDays": 10,
+      "dueDate": "01 Jun 2025"
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep-1",
+      "name": "Shipment Summary - May 2025",
+      "type": "Shipment Report",
+      "generatedOn": "31 May, 2025 10:30 AM",
+      "generatedBy": "Rohit Sharma",
+      "data": {
+        "totalShipments": 12540,
+        "delivered": 11230,
+        "inTransit": 980,
+        "exceptions": 330
+      }
+    },
+    {
+      "id": "rep-2",
+      "name": "On-time Performance Report",
+      "type": "Performance Report",
+      "generatedOn": "31 May, 2025 09:15 AM",
+      "generatedBy": "Rohit Sharma",
+      "data": {
+        "onTimeRate": "92.6%",
+        "totalShipments": 12540,
+        "onTime": 11610,
+        "delayed": 930
+      }
+    },
+    {
+      "id": "rep-3",
+      "name": "Customer Shipment Analysis",
+      "type": "Customer Insights",
+      "generatedOn": "30 May, 2025 04:45 PM",
+      "generatedBy": "Anita Verma",
+      "data": {
+        "topCustomer": "TechMart India",
+        "totalCustomers": 45,
+        "activeContracts": 12
+      }
+    },
+    {
+      "id": "rep-4",
+      "name": "Revenue Report - May 2025",
+      "type": "Financial Report",
+      "generatedOn": "30 May, 2025 11:20 AM",
+      "generatedBy": "Rohit Sharma",
+      "data": {
+        "totalRevenue": "₹24.5L",
+        "growth": "+14.2%"
+      }
+    },
+    {
+      "name": "Shipment Summary - Jul 2026",
+      "type": "Shipment Report",
+      "generatedOn": "11 Jul 2026 10:22 PM",
+      "generatedBy": "Rohit Sharma",
+      "data": {
+        "totalShipments": 12540,
+        "delivered": 11230,
+        "inTransit": 980,
+        "exceptions": 330,
+        "onTimeRate": "89.6%"
+      },
+      "id": "96q9f0hx1"
+    },
+    {
+      "name": "Shipment Summary - Jul 2026",
+      "type": "Shipment Report",
+      "generatedOn": "11 Jul 2026 10:23 PM",
+      "generatedBy": "Rohit Sharma",
+      "data": {
+        "totalShipments": 12540,
+        "delivered": 11230,
+        "inTransit": 980,
+        "exceptions": 330,
+        "onTimeRate": "89.6%"
+      },
+      "id": "jb3l8eukx"
+    },
+    {
+      "name": "Shipment Summary - Jul 2026",
+      "type": "Shipment Report",
+      "generatedOn": "11 Jul 2026 10:23 PM",
+      "generatedBy": "Rohit Sharma",
+      "data": {
+        "totalShipments": 12540,
+        "delivered": 11230,
+        "inTransit": 980,
+        "exceptions": 330,
+        "onTimeRate": "89.6%"
+      },
+      "id": "32cr2x9dy"
+    },
+    {
+      "name": "sonu",
+      "type": "Financial Report",
+      "generatedOn": "11 Jul 2026 10:29 PM",
+      "generatedBy": "Rohit Sharma",
+      "data": {
+        "totalShipments": 12540,
+        "delivered": 11230,
+        "inTransit": 980,
+        "exceptions": 330,
+        "onTimeRate": "89.6%"
+      },
+      "id": "uqp9r36sz"
+    }
+  ],
+  "masters": [
+    {
+      "id": "m1",
+      "hubName": "Mumbai Main Hub",
+      "code": "MUM-01",
+      "city": "Mumbai",
+      "baseRate": 45,
+      "transitDays": 2,
+      "manager": "Rohan Deshmukh",
+      "status": "Active"
+    },
+    {
+      "id": "m2",
+      "hubName": "Delhi Sorting Hub",
+      "code": "DEL-02",
+      "city": "New Delhi",
+      "baseRate": 50,
+      "transitDays": 3,
+      "manager": "Karan Malhotra",
+      "status": "Active"
+    },
+    {
+      "id": "m3",
+      "hubName": "Bangalore Central Hub",
+      "code": "BLR-03",
+      "city": "Bengaluru",
+      "baseRate": 40,
+      "transitDays": 1,
+      "manager": "Siddharth Raju",
+      "status": "Active"
+    },
+    {
+      "hubName": "Hyderabad Hub",
+      "code": "HYD-04",
+      "city": "Hyderabad",
+      "baseRate": 45,
+      "transitDays": 2,
+      "manager": "Ramesh Varma",
+      "status": "Active",
+      "id": "ntxplaf"
+    }
+  ],
+  "managers": [
+    {
+      "id": "mgr1",
+      "name": "Amit Sharma",
+      "role": "Operations Director",
+      "email": "amit.sharma@onexpress.com",
+      "phone": "+91 98123 45678",
+      "status": "Active",
+      "joinedDate": "2024-03-12"
+    },
+    {
+      "id": "mgr2",
+      "name": "Priya Nair",
+      "role": "Logistics Manager",
+      "email": "priya.nair@onexpress.com",
+      "phone": "+91 88234 56789",
+      "status": "Active",
+      "joinedDate": "2024-07-22"
+    },
+    {
+      "id": "mgr3",
+      "name": "Vikram Rathore",
+      "role": "Warehouse Supervisor",
+      "email": "vikram.rathore@onexpress.com",
+      "phone": "+91 77345 67890",
+      "status": "Inactive",
+      "joinedDate": "2025-01-15"
+    }
+  ],
+  "consignments": [
+    {
+      "id": "cns1",
+      "consignmentNumber": "CNS-8823401",
+      "trackingNumber": "ON-54321-EXP",
+      "customerName": "TechGear Solutions",
+      "weightKg": 2.4,
+      "sizeDimensions": "30x20x15 cm",
+      "courierPartner": "ON Express Priority",
+      "handlingClass": "Fragile / Electronics",
+      "loadingStatus": "Dispatched"
+    },
+    {
+      "id": "cns2",
+      "consignmentNumber": "CNS-9912384",
+      "trackingNumber": "LTX123456789IN",
+      "customerName": "Fashion Hub",
+      "weightKg": 1.2,
+      "sizeDimensions": "15x15x10 cm",
+      "courierPartner": "ON Express Standard",
+      "handlingClass": "Standard Apparel",
+      "loadingStatus": "Awaiting Pickup"
+    }
+  ],
+  "vouchers": [
+    {
+      "id": "vch1",
+      "voucherNumber": "VCH-2026-901",
+      "date": "2026-07-12",
+      "description": "Fuel reimbursement - Trip BR01DB9895",
+      "category": "Fuel",
+      "debitAmount": 4500,
+      "creditAmount": 0,
+      "paymentMode": "UPI",
+      "transactionStatus": "Approved"
+    },
+    {
+      "id": "vch2",
+      "voucherNumber": "VCH-2026-902",
+      "date": "2026-07-13",
+      "description": "Freight charges paid to third-party fleet",
+      "category": "Freight",
+      "debitAmount": 18200,
+      "creditAmount": 0,
+      "paymentMode": "Bank Transfer",
+      "transactionStatus": "Pending"
+    },
+    {
+      "id": "vch3",
+      "voucherNumber": "VCH-2026-903",
+      "date": "2026-07-14",
+      "description": "Customer invoice payment received - Inv-00125",
+      "category": "Customer Payments",
+      "debitAmount": 0,
+      "creditAmount": 32000,
+      "paymentMode": "UPI",
+      "transactionStatus": "Approved"
+    },
+    {
+      "description": "Office chairs purchase",
+      "category": "Freight",
+      "debitAmount": 12000,
+      "creditAmount": 0,
+      "paymentMode": "Bank Transfer",
+      "transactionStatus": "Approved",
+      "id": "fec7dtj",
+      "voucherNumber": "VCH-2026-534",
+      "date": "2026-07-14"
+    }
+  ],
+  "master_offices": [
+    {
+      "id": "mo1",
+      "officeName": "Mumbai Corporate HQ",
+      "code": "MUM-HQ",
+      "city": "Mumbai",
+      "phone": "+91 22 4567 8901",
+      "status": "Active"
+    },
+    {
+      "id": "mo2",
+      "officeName": "Delhi Regional Office",
+      "code": "DEL-RO",
+      "city": "New Delhi",
+      "phone": "+91 11 3456 7890",
+      "status": "Active"
+    },
+    {
+      "id": "mo3",
+      "officeName": "Bengaluru Tech Hub",
+      "code": "BLR-TH",
+      "city": "Bengaluru",
+      "phone": "+91 80 5678 9012",
+      "status": "Active"
+    },
+    {
+      "officeName": "Kolkata Hub Office",
+      "code": "KOL-HO",
+      "city": "Kolkata",
+      "phone": "+91 33 2234 5678",
+      "status": "Active",
+      "id": "i87ijp0"
+    }
+  ],
+  "master_parties": [
+    {
+      "id": "mp1",
+      "partyName": "Reliance Retail Ltd",
+      "clientCode": "REL-RETAIL",
+      "gstNumber": "27AAACR1234F1Z0",
+      "contactPerson": "Ramesh Kumar",
+      "status": "Active"
+    },
+    {
+      "id": "mp2",
+      "partyName": "Amazon India Logistics",
+      "clientCode": "AMZN-LOG",
+      "gstNumber": "29AAACA5678H2Z5",
+      "contactPerson": "Shreya Patel",
+      "status": "Active"
+    },
+    {
+      "id": "mp3",
+      "partyName": "Flipkart Wholesale Pvt Ltd",
+      "clientCode": "FK-WHOLESALE",
+      "gstNumber": "07AAACF9012D3Z8",
+      "contactPerson": "Nitin Gupta",
+      "status": "Inactive"
+    }
+  ],
+  "master_items": [
+    {
+      "id": "mi1",
+      "itemName": "Smartphone Electronics Pack",
+      "category": "Electronics",
+      "packageType": "Cardboard Box",
+      "defaultWeight": 1.5,
+      "hazardClass": "Non-Hazardous"
+    },
+    {
+      "id": "mi2",
+      "itemName": "Premium Apparel Carton",
+      "category": "Apparel",
+      "packageType": "Carton Box",
+      "defaultWeight": 12,
+      "hazardClass": "Non-Hazardous"
+    },
+    {
+      "id": "mi3",
+      "itemName": "Industrial Solvents (Class 3)",
+      "category": "Chemicals",
+      "packageType": "Steel Drum",
+      "defaultWeight": 25,
+      "hazardClass": "Flammable Liquid"
+    }
+  ],
+  "master_stations": [
+    {
+      "id": "ms1",
+      "stationName": "Mumbai Main Sorting Station",
+      "code": "MUM-SS",
+      "state": "Maharashtra",
+      "zone": "West",
+      "deliveryPinCodes": "400001, 400002, 400003"
+    },
+    {
+      "id": "ms2",
+      "stationName": "Delhi Gateway Station",
+      "code": "DEL-GW",
+      "state": "Delhi",
+      "zone": "North",
+      "deliveryPinCodes": "110001, 110002, 110003"
+    },
+    {
+      "id": "ms3",
+      "stationName": "Kolkata Hub Station",
+      "code": "KOL-HB",
+      "state": "West Bengal",
+      "zone": "East",
+      "deliveryPinCodes": "700001, 700002, 700003"
+    }
+  ],
+  "master_units": [
+    {
+      "id": "mu1",
+      "unitName": "Kilogram",
+      "abbreviation": "Kg",
+      "description": "Standard unit of weight measurement"
+    },
+    {
+      "id": "mu2",
+      "unitName": "Standard Box",
+      "abbreviation": "Box",
+      "description": "Medium-sized cardboard box cargo unit"
+    },
+    {
+      "id": "mu3",
+      "unitName": "Metric Ton",
+      "abbreviation": "Ton",
+      "description": "Bulk heavy freight weight unit"
+    }
+  ],
+  "master_vehicles": [
+    {
+      "id": "mv1",
+      "vehicleNo": "MH02AA1234",
+      "type": "Tata 407",
+      "driverName": "Rajesh Kumar",
+      "capacityTons": 4.5,
+      "status": "Active"
+    },
+    {
+      "id": "mv2",
+      "vehicleNo": "DL01BC5678",
+      "type": "Ashok Leyland 1615",
+      "driverName": "Suresh Dev",
+      "capacityTons": 16,
+      "status": "Active"
+    },
+    {
+      "id": "mv3",
+      "vehicleNo": "KA03XY9012",
+      "type": "Mahindra Bolero Pickup",
+      "driverName": "Amit Patel",
+      "capacityTons": 1.5,
+      "status": "Inactive"
+    }
+  ],
+  "master_users": [
+    {
+      "id": "musr1",
+      "name": "Ankit Singh",
+      "role": "Admin",
+      "email": "admin@onexpress.com",
+      "phone": "+91 99999 88888",
+      "status": "Active"
+    },
+    {
+      "id": "musr2",
+      "name": "Rohit Sharma",
+      "role": "Operations Manager",
+      "email": "rohit.sharma@onexpress.com",
+      "phone": "+91 88888 77777",
+      "status": "Active"
+    },
+    {
+      "id": "musr3",
+      "name": "Karan Malhotra",
+      "role": "Hub Supervisor",
+      "email": "karan.m@onexpress.com",
+      "phone": "+91 77777 66666",
+      "status": "Active"
+    }
+  ],
+  "master_rates": [
+    {
+      "id": "mr1",
+      "serviceType": "Express Air",
+      "sourceZone": "North",
+      "destinationZone": "West",
+      "ratePerKg": 85,
+      "handlingCharge": 250
+    },
+    {
+      "id": "mr2",
+      "serviceType": "Standard Ground",
+      "sourceZone": "North",
+      "destinationZone": "South",
+      "ratePerKg": 35,
+      "handlingCharge": 100
+    },
+    {
+      "id": "mr3",
+      "serviceType": "Super Saver",
+      "sourceZone": "West",
+      "destinationZone": "East",
+      "ratePerKg": 25,
+      "handlingCharge": 50
+    }
+  ],
+  "master_franchises": [
+    {
+      "id": "mf1",
+      "franchiseName": "Express Logistics Franchise",
+      "code": "EL-FRAN-01",
+      "ownerName": "Sunil Varma",
+      "city": "Pune",
+      "commissionRate": 12.5,
+      "status": "Active"
+    },
+    {
+      "id": "mf2",
+      "franchiseName": "South Speed Freight Franchise",
+      "code": "SSF-FRAN-02",
+      "ownerName": "K. Venkatesh",
+      "city": "Chennai",
+      "commissionRate": 15,
+      "status": "Active"
+    },
+    {
+      "id": "mf3",
+      "franchiseName": "North East Cargo Franchise",
+      "code": "NEC-FRAN-03",
+      "ownerName": "Pranab Phukan",
+      "city": "Guwahati",
+      "commissionRate": 10,
+      "status": "Inactive"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

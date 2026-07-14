@@ -1,0 +1,114 @@
+.faq-section {
+  padding: 5rem 1.5rem;
+  background-color: var(--white);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.faq-container {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.faq-heading-main {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #D11218; /* Bold red as shown in DTDC FAQs */
+  text-align: center;
+}
+
+/* Accordion List */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.faq-item {
+  border: 1px solid #94A3B8; /* Sharp darker border */
+  border-radius: var(--radius-sm);
+  background-color: var(--white);
+  transition: var(--transition-normal);
+  overflow: hidden;
+}
+
+.faq-item:hover {
+  border-color: #D11218;
+}
+
+.faq-item.open {
+  border-color: #D11218;
+}
+
+.faq-question-btn {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.1rem 1.5rem;
+  text-align: left;
+  gap: 1.5rem;
+}
+
+.faq-question-text {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #002253; /* Deep blue text */
+  transition: var(--transition-fast);
+}
+
+.faq-question-btn:hover .faq-question-text {
+  color: #D11218;
+}
+
+.faq-item.open .faq-question-text {
+  color: #D11218;
+}
+
+.faq-chevron-wrapper {
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition-normal);
+}
+
+.faq-chevron {
+  font-size: 1.5rem;
+  transition: var(--transition-normal);
+}
+
+.faq-item.open .faq-chevron {
+  transform: rotate(180deg);
+  color: #D11218;
+}
+
+/* Smooth Height Grid Animation */
+.faq-answer-container {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.3s ease;
+}
+
+.faq-item.open .faq-answer-container {
+  grid-template-rows: 1fr;
+}
+
+.faq-answer-content {
+  overflow: hidden;
+}
+
+.faq-answer-content p {
+  padding: 0 1.5rem 1.5rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .faq-heading-main {
+    font-size: 2rem;
+  }
+}

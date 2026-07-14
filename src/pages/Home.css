@@ -1,0 +1,11 @@
+.home-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.home-main-content {
+  flex: 1;
+  width: 100%;
+  position: relative;
+}

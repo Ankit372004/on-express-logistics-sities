@@ -1,0 +1,100 @@
+.support-section {
+  padding: 5rem 1.5rem;
+  background-color: var(--white);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.support-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3.5rem;
+}
+
+.support-heading-main {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #002253; /* Deep corporate blue */
+  text-align: center;
+  letter-spacing: -0.5px;
+}
+
+.support-cards-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.action-block-card {
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  transition: var(--transition-normal);
+  box-shadow: 0 4px 6px -1px rgba(0, 87, 217, 0.02);
+}
+
+/* Color schemes matching DTDC image */
+.card-dispute {
+  background-color: #F0F6FF; /* Very light blue */
+}
+
+.card-chat {
+  background-color: #F0F6FF; /* Very light blue */
+}
+
+.card-callback {
+  background-color: #FFF5F0; /* Very light peach */
+}
+
+.card-stores {
+  background-color: #FFF5F0; /* Very light peach */
+}
+
+.action-block-text {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #002253;
+  text-align: center;
+  line-height: 1.4;
+}
+
+/* Hover effects */
+.action-block-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 20px -8px rgba(0, 34, 83, 0.12);
+}
+
+.card-dispute:hover, .card-chat:hover {
+  background-color: #E2EDFF;
+}
+
+.card-callback:hover, .card-stores:hover {
+  background-color: #FFEAE0;
+}
+
+@media (max-width: 992px) {
+  .support-cards-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .support-cards-row {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .action-block-card {
+    height: 140px;
+    padding: 1.5rem;
+  }
+  .support-heading-main {
+    font-size: 1.75rem;
+  }
+}
